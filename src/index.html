@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FakeStore - Mi Tienda Online</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/api-store.css">
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">FakeStore API</a>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <section class="mb-5">
+            <h2 class="text-center mb-4">Destacados</h2>
+            <div id="carrusel" class="carousel slide shadow" data-bs-ride="carousel">
+                </div>
+        </section>
+
+        <section class="mb-5">
+            <h2 class="mb-4">Ofertas Imperdibles</h2>
+            <div id="ofertas" class="row g-4">
+                </div>
+        </section>
+
+        <section>
+            <h2 class="mb-4">Catálogo Completo</h2>
+            <div id="catalogo" class="row row-cols-1 row-cols-md-3 row-cols-lg-4 g-4">
+                </div>
+        </section>
+    </main>
+
+    <div class="modal fade" id="modalDetalles" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content" id="contenidoModal">
+                </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/api-store.js"></script>
+</body>
+</html>

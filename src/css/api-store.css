@@ -1,0 +1,16 @@
+.card-img-top {
+    transition: transform 0.3s ease;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
+.carousel-item {
+    transition: transform 0.6s ease-in-out;
+}
+
+#catalogo .card {
+    border: none;
+    border-radius: 15px;
+}
